@@ -1,5 +1,5 @@
 #Plugins Support
-##How they work?
+##How do they work?
 Plugins are able to add functionality to any page of Cyber Works as well as change the look and design and add more features. They work by having files which are injected into other files and overwriting existing pages, this makes it easier for developers as they only need to add in the files that they need.
 ##Structure
 Below is the standard structure for plugins using all of the available features, you can find the plugin at `link soon`. All of the below files and folders are optional except `plugin.json`.
